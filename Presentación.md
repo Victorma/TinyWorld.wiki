@@ -7,6 +7,7 @@ El equipo de desarrollo encargado de la realización del proyecto está formado 
 * Víctor Manuel Pérez Colado
 * Juan Zamorano 
 La participación de Juan Zamorano se reduce a la parte correspondiente a DASI.
+
 ## Descripción del proyecto
 Tiny World es un novedoso proyecto de inteligencia artificial llevada al mundo de los videojuegos en el que el jugador realizará el papel de ser omnipotente que dicta las órdenes del mundo en el que habitan sus personajes. El juego propondrá una serie de objetivos a cumplir durante la consecución de la partida y el jugador deberá organizar a sus personajes para que logren el máximo número de objetivos. A simple vista puede parecer simple, un juego clásico de interacción con el mundo. Sin embargo, la diferencia clave reside en la forma de interactuar con sus personajes. Para hacerlo, la única forma será el lenguaje, de forma escrita o hablada. 
 
