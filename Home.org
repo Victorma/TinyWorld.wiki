@@ -31,3 +31,9 @@ El reto del usuario es, por lo tanto, descubrir la mejor forma para lograr el ob
 
 Estos aspectos de inteligencia se desarrollarán y especificarán en sus respectivos apartados.
 
+## Identificación de actores y funcionalidad
+
+Para este proyecto podemos observar los distintos actores y las distintas funcionalidades de las que disponen. 
+A continuación se exponen los diferentes casos de uso que el usuario de la aplicación puede realizar mediante la interacción con la misma:
+
+
