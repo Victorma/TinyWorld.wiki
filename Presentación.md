@@ -6,6 +6,7 @@ El equipo de desarrollo encargado de la realización del proyecto está formado 
 * Iván José Pérez Colado
 * Víctor Manuel Pérez Colado
 * Juan Zamorano 
+
 La participación de Juan Zamorano se reduce a la parte correspondiente a DASI.
 
 ## Descripción del proyecto
